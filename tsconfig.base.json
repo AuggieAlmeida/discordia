@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@discordia/ui": ["packages/ui/src"],
+      "@discordia/utils": ["packages/utils/src"],
+      "@discordia/types": ["packages/types/src"],
+      "@discordia/config": ["packages/config/src"],
+      "@discordia/hooks": ["packages/hooks/src"]
+    }
+  }
+}
+
+

@@ -1,0 +1,94 @@
+.features {
+  position: relative;
+  z-index: 3;
+  padding: 2rem 20px 2rem;
+  background-color: var(--dark-light);
+  border-left: 0px !important;
+  border-right: 0px !important;
+  border: 20px var(--primary) solid;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, rgba(26, 26, 46, 0.8) 0%, rgba(42, 42, 78, 0.8) 100%);
+  overflow: hidden;
+  border-radius: 20px;
+  border: 2px solid var(--border);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  padding: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.feature-card:hover {
+  border-color: var(--secondary);
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(var(--secondary-rgb), 0.2);
+}
+
+.feature-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.feature-icon {
+  min-width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 30% 30%, rgba(var(--secondary-rgb), 0.35), rgba(var(--primary-rgb), 0.25));
+  border: 2px solid rgba(var(--secondary-rgb), 0.6);
+  box-shadow: 0 8px 24px rgba(var(--primary-rgb), 0.22), inset 0 0 12px rgba(var(--secondary-rgb), 0.25);
+}
+
+.feature-icon i {
+  font-size: 1.5rem;
+  color: var(--light);
+}
+
+.feature-card h3 {
+  font-size: 1.7rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  color: var(--secondary);
+}
+
+.feature-card p {
+  text-align: left;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+}
+
+.feature-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 2px;
+  background: linear-gradient(135deg, rgba(var(--secondary-rgb), 0), rgba(var(--primary-rgb), 0));
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.feature-card:hover::after {
+  background: linear-gradient(135deg, rgba(var(--secondary-rgb), 0.6), rgba(var(--primary-rgb), 0.6));
+}
+

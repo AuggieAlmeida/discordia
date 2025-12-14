@@ -1,0 +1,190 @@
+.hero-background {
+  background-image: linear-gradient(145deg, rgba(var(--secondary-rgb), 0.1), rgba(var(--primary-rgb), 0.2) 30%), url('/BG.png');
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5rem 20px;
+  gap: 4rem;
+  min-height: 600px;
+  position: relative;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-title {
+  font-size: 6.5rem;
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 1rem;
+  --angle: 0deg;
+  background: conic-gradient(from var(--angle) at 50% 50%, var(--primary) 0deg, var(--primary-light) 90deg, var(--secondary) 180deg, var(--primary) 270deg, var(--primary) 360deg);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+  animation: spin-angle 8s linear infinite;
+  text-shadow: 0 6px 18px rgba(var(--primary-rgb), 0.08), 0 4px 12px rgba(var(--secondary-rgb), 0.06);
+}
+
+.hero-title span {
+  font-size: 4.6rem;
+  font-weight: 600;
+  color: #fff;
+  -webkit-text-fill-color: #fff;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.hero-copy {
+  font-size: 1.5rem;
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 1.25rem;
+  max-width: 560px;
+  font-weight: 200;
+}
+
+.hero-copy span {
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.hero-copy span:nth-child(6) {
+  color: var(--primary);
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero-image::before {
+  content: '';
+  position: absolute;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(var(--secondary-rgb), 0.28) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: glow-pulse-large 4s ease-in-out infinite;
+  z-index: 0;
+  filter: blur(40px);
+}
+
+.hero-image::after {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(var(--primary-rgb), 0.36) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: glow-pulse-small 3s ease-in-out infinite reverse;
+  z-index: 0;
+  filter: blur(30px);
+}
+
+.bg-logo-background {
+  position: absolute;
+  width: 100%;
+  max-width: 730px;
+  border-radius: 20px;
+  filter: drop-shadow(0 0 60px rgba(var(--secondary-rgb), 0.42)) drop-shadow(0 0 100px rgba(var(--primary-rgb), 0.32));
+  animation: float 3s ease-in-out infinite;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+.bg-logo-main {
+  position: relative;
+  width: 100%;
+  max-width: 730px;
+  border-radius: 20px;
+  filter: drop-shadow(0 20px 80px rgba(var(--secondary-rgb), 0.5)) drop-shadow(0 30px 120px rgba(var(--primary-rgb), 0.4)) drop-shadow(0 40px 150px rgba(var(--primary-rgb), 0.28));
+  animation: float 3s ease-in-out infinite;
+  z-index: 2;
+}
+
+.image-cta {
+  position: absolute;
+  left: 40px;
+  bottom: 30px;
+  display: flex;
+  gap: 1rem;
+  z-index: 3;
+}
+
+.image-btn {
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.image-btn i {
+  font-size: 1.3rem;
+  color: var(--light);
+}
+
+.image-btn.btn-primary {
+  background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  border: 3px solid transparent;
+  border-radius: 12px;
+}
+
+.image-btn.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  border: 3px solid rgba(var(--primary-rgb), 1);
+  border-radius: 12px;
+}
+
+.image-btn.btn-primary::before,
+.image-btn.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(100% + 8px);
+  height: calc(100% + 8px);
+  border-radius: 12px;
+  z-index: -1;
+}
+
+.image-btn.btn-primary::before {
+  background: conic-gradient(from var(--angle), rgba(var(--secondary-rgb), 0.6), rgba(var(--secondary-rgb), 0.6) 5%, rgba(var(--primary-rgb), 0.6) 50%, rgba(var(--primary-rgb), 0.6) 95%, rgba(var(--secondary-rgb), 0.6));
+  animation: spin-angle 6s linear infinite;
+  --angle: 0deg;
+  opacity: 0.95;
+}
+
+.image-btn.btn-primary::after {
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+}
+

@@ -1,0 +1,53 @@
+# Node / Next.js
+node_modules
+.next
+next-env.d.ts
+*.log
+ARCHITECTURE.MD
+
+# Build output
+dist
+build
+out
+coverage
+
+# Editor directories and files
+.DS_Store
+.idea
+.vscode
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Turborepo
+.turbo
+
+# pnpm
+pnpm-debug.log*
+.pnpm-store
+
+# Prisma
+prisma/migrations
+
+# Testing
+.nyc_output
+
+# Docker
+docker-compose.override.yml
+
+# Homebrew/Services
+~/Library/LaunchAgents
+~/Library/LaunchDaemons
+
+# IDE
+*.swp
+*.swo
+*~
+*.iml
+
+# OS
+Thumbs.db
+
+
